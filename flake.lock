@@ -41,11 +41,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793817010,
-        "narHash": "sha256-4yU/PgQwloSN/zePgY2+FRhBt+uoDet+ewGbdoanXaU=",
+        "lastModified": 1793819486,
+        "narHash": "sha256-rL7DwlwfsKpPUQRpaIf0egXkQurNUxxCtdWzalL5PGo=",
         "ref": "refs/heads/master",
-        "rev": "485b72aab2e5246dc778ae04f0dbd024ba65f36a",
-        "revCount": 22,
+        "rev": "2cd79d2aeea095a10ddd11de572309ee2b3f377a",
+        "revCount": 24,
         "type": "git",
         "url": "file:///Users/jtobin/src/mssmt"
       },
