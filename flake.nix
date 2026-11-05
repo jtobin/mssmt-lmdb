@@ -3,7 +3,9 @@
 
   inputs = {
     mssmt = {
-      url = "git+file:///Users/jtobin/src/mssmt";
+      type = "git";
+      url  = "git://git.jtobin.io/mssmt.git";
+      ref  = "master";
       inputs.ppad-base16.follows = "ppad-base16";
       inputs.ppad-sha256.follows = "ppad-sha256";
       inputs.ppad-nixpkgs.follows = "ppad-nixpkgs";

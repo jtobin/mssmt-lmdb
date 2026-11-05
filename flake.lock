@@ -43,15 +43,16 @@
       "locked": {
         "lastModified": 1793850332,
         "narHash": "sha256-rlPzYYSB9KK3xGThwJEn55omRds0r/cmFsUD+MecO70=",
-        "ref": "refs/heads/master",
+        "ref": "master",
         "rev": "97e373a201ac46a3567bbd2237a77d95864b5603",
         "revCount": 26,
         "type": "git",
-        "url": "file:///Users/jtobin/src/mssmt"
+        "url": "git://git.jtobin.io/mssmt.git"
       },
       "original": {
+        "ref": "master",
         "type": "git",
-        "url": "file:///Users/jtobin/src/mssmt"
+        "url": "git://git.jtobin.io/mssmt.git"
       }
     },
     "nixpkgs": {
