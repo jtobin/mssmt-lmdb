@@ -1,6 +1,6 @@
 # mssmt-lmdb
 
-Merkle-sum sparse merkle trees (MS-SMTs) held in [LMDB][lmdb], via
+Merkle-Sum Sparse Merkle Trees (MS-SMTs) held in [LMDB][lmdb], via
 mssmt and [ppad-lmdb][plmdb].
 
 A store holds any number of named trees in an LMDB environment: each
@@ -13,7 +13,7 @@ for each kind of tree that mssmt provides:
   whose branches commit to the hash and sum of each of their children.
 
 * `Data.MSSMT.LMDB.Aggregate`: for trees whose branches commit to their
-  children's hashes and the sum of their sums, as in Taproot Assets.
+  children's hashes and the sum of their sums.
 
 ## Usage
 
@@ -67,11 +67,11 @@ one transaction, takes roughly 1.8 ms for a split tree, and 15 ms for
 an aggregate one. A proof, in its own read transaction, takes roughly
 5 μs in a store of 1000 leaves, and 12 μs in one of 100000.
 
-The benchmark suite follows that of the Taproot Assets SQL-backed tree
-store, against which aggregate trees here are about 3 to 15 times
-faster at inserting batches, and 35 to 55 times faster at proving.
-Note that on macOS, LMDB syncs commits with `fsync`, rather than the
-`F_FULLFSYNC` that Taproot Assets configures SQLite to use.
+The benchmark suite follows that of the [Taproot Assets][tapd]
+SQL-backed tree store, against which aggregate trees here are about 3
+to 15 times faster at inserting batches, and 35 to 55 times faster at
+proving. Note that on macOS, LMDB syncs commits with `fsync`, rather
+than the `F_FULLFSYNC` that Taproot Assets configures SQLite to use.
 
 Use `cabal bench` to run the benchmark suite. You should compile with
 the 'llvm' flag for maximum performance.
@@ -100,6 +100,7 @@ $ cabal repl mssmt-lmdb
 to get a REPL for the main library, or `cabal test` to run the test
 suite.
 
+[tapd]: https://github.com/lightninglabs/taproot-assets
 [lmdb]: https://www.symas.com/lmdb
 [plmdb]: https://github.com/ppad-tech/lmdb
 [nixos]: https://nixos.org/

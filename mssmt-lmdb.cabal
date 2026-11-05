@@ -1,7 +1,7 @@
 cabal-version:      3.0
 name:               mssmt-lmdb
 version:            0.1.0
-synopsis:           An LMDB-backed merkle-sum sparse merkle tree
+synopsis:           An LMDB-backed Merkle-Sum Sparse Merkle Tree.
 license:            MIT
 license-file:       LICENSE
 author:             Jared Tobin
@@ -10,7 +10,7 @@ category:           Data Structures
 build-type:         Simple
 tested-with:        GHC == 9.10.3
 description:
-  A merkle-sum sparse merkle tree (MS-SMT) held in an LMDB environment,
+  A Merkle-Sum Sparse Merkle Tree (MS-SMT) held in an LMDB environment,
   via mssmt and ppad-lmdb.
 
 flag llvm

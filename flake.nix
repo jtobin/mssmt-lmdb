@@ -1,5 +1,5 @@
 {
-  description = "An LMDB-backed merkle-sum sparse merkle tree.";
+  description = "An LMDB-backed Merkle-Sum Sparse Merkle Tree.";
 
   inputs = {
     mssmt = {
