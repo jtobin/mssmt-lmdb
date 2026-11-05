@@ -1,0 +1,8 @@
+# Changelog
+
+- 0.1.0 (2026-11-05)
+  * Initial release, supporting Merkle-Sum Sparse Merkle Trees held in
+    LMDB, via mssmt and ppad-lmdb: stores of any number of named split or
+    aggregate trees, each operation on which runs in its own
+    transaction, loading only the paths it touches and writing only the
+    nodes it creates.
