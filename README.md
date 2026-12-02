@@ -1,7 +1,10 @@
 # mssmt-lmdb
 
+[![](https://img.shields.io/hackage/v/mssmt-lmdb?color=blue)](https://hackage.haskell.org/package/mssmt-lmdb)
+![](https://img.shields.io/badge/license-MIT-brightgreen)
+
 Merkle-Sum Sparse Merkle Trees (MS-SMTs) held in [LMDB][lmdb], via
-mssmt and [ppad-lmdb][plmdb].
+[mssmt][mssmt] and [ppad-lmdb][plmdb].
 
 A store holds any number of named trees in an LMDB environment: each
 tree's nodes, keyed by the hashes of their commitments, and its root.
@@ -67,20 +70,8 @@ one transaction, takes roughly 1.8 ms for a split tree, and 15 ms for
 an aggregate one. A proof, in its own read transaction, takes roughly
 5 μs in a store of 1000 leaves, and 12 μs in one of 100000.
 
-The benchmark suite follows that of the [Taproot Assets][tapd]
-SQL-backed tree store, against which aggregate trees here are about 3
-to 15 times faster at inserting batches, and 35 to 55 times faster at
-proving. Note that on macOS, LMDB syncs commits with `fsync`, rather
-than the `F_FULLFSYNC` that Taproot Assets configures SQLite to use.
-
 Use `cabal bench` to run the benchmark suite. You should compile with
 the 'llvm' flag for maximum performance.
-
-## Limitations
-
-Nodes that a tree no longer refers to aren't yet pruned, so a store
-grows with every change to its trees. LMDB permits one open environment
-per path per process.
 
 ## Development
 
@@ -102,6 +93,7 @@ suite.
 
 [tapd]: https://github.com/lightninglabs/taproot-assets
 [lmdb]: https://www.symas.com/lmdb
+[mssmt]: https://github.com/jtobin/mssmt
 [plmdb]: https://github.com/ppad-tech/lmdb
 [nixos]: https://nixos.org/
 [flake]: https://nixos.org/manual/nix/unstable/command-ref/new-cli/nix3-flake.html
