@@ -126,7 +126,7 @@ leaf_record (Commitment _ s) lh (Key k) v =
     pokeByteOff p 0 (0 :: Word8)
     poke_hash p 1 lh
     poke_be64 p 33 s
-    BU.unsafeUseAsCString k $ \q -> copyBytes (p `plusPtr` 41) (castPtr q) 32
+    poke_hash p 41 k
     BU.unsafeUseAsCString v $ \q ->
       copyBytes (p `plusPtr` 73) (castPtr q) (BS.length v)
 
